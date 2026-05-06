@@ -1,0 +1,29 @@
+body { width: 360px; font-family: -apple-system, sans-serif; background: #fdfdfd; margin: 0; padding: 12px; color: #333; }
+.header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #333; padding-bottom: 8px; margin-bottom: 12px; }
+h2 { font-size: 16px; margin: 0; }
+h3 { font-size: 13px; color: #666; margin: 0 0 8px 0; }
+.mode-btn { font-size: 11px; padding: 4px 8px; cursor: pointer; border: 1px solid #ccc; background: #fff; border-radius: 4px; }
+.primary-btn { background: #333; color: #fff; border: none; padding: 10px; width: 100%; border-radius: 4px; cursor: pointer; margin-bottom: 5px; }
+
+/* 识图模式样式 */
+.tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
+.tab { padding: 4px 12px; background: #eee; border-radius: 20px; font-size: 12px; cursor: pointer; white-space: nowrap; }
+.tab.active { background: #333; color: #fff; }
+.list { display: flex; flex-direction: column; gap: 8px; max-height: 380px; overflow-y: auto; }
+.prompt-item { display: flex; align-items: center; background: #fff; border: 1px solid #eee; border-radius: 6px; padding: 10px; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.content-body { flex: 1; overflow: hidden; }
+.item-title { font-weight: bold; font-size: 13px; margin-bottom: 3px; }
+.item-text { font-size: 11px; color: #888; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.edit-entry-btn { font-size: 10px; color: #007bff; border: none; background: none; cursor: pointer; padding: 5px; }
+
+/* 管理模式样式 */
+.section-box { background: #fff; border: 1px solid #eee; padding: 10px; border-radius: 6px; margin-bottom: 15px; }
+.admin-cat-row { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #f9f9f9; font-size: 12px; }
+.admin-cat-row button { font-size: 10px; margin-left: 4px; }
+input, textarea { width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #ddd; border-radius: 4px; margin-bottom: 8px; font-size: 12px; }
+textarea { height: 70px; resize: none; }
+.backup-grid { display: flex; gap: 8px; }
+.backup-grid button { flex: 1; font-size: 11px; padding: 6px; }
+
+.hidden { display: none !important; }
+#cancel-edit-btn { background: none; color: #999; border: none; width: 100%; font-size: 11px; text-decoration: underline; cursor: pointer; }

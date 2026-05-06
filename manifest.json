@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "极简提示词 Pro - 蓝色全能修复版",
+  "version": "3.6",
+  "description": "提示词管理、自动同步、快速插入、导入导出和隐私保护",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
